@@ -172,16 +172,24 @@ DhamaniCare_Project/
 - Python 3.10 أو أحدث
 - لا تحتاج مفتاح API لتشغيل النسخة المحلية الأساسية
 
-```bash
+```powershell
+# Windows
 git clone https://github.com/SWE90/DhamaniCare.git
 cd DhamaniCare
-python -m venv .venv
-source .venv/bin/activate
+py -3 -m venv .venv
+Set-ExecutionPolicy -Scope Process Bypass
+.\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-cp .env.example .env
+Copy-Item .env.example .env -ErrorAction SilentlyContinue
 python scripts/generate_synthetic_data.py --seed 20260805
 python scripts/ingest_knowledge_base.py
-streamlit run app.py
+python -m streamlit run app.py
+```
+
+أو تشغيل سريع عبر السكربت:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\scripts\run_windows.ps1
 ```
 
 افتح `http://localhost:8501` بعد تشغيل التطبيق.
