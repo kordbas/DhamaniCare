@@ -1,0 +1,6 @@
+case_id,order_ref,product_ref,purchase_date,issue_category,expected_status,has_evidence
+TC-01,ORD-1001,PRD-LAP-001,2026-01-15,hardware_failure,eligible,true
+TC-02,ORD-1002,PRD-MOB-001,2025-04-20,hardware_failure,not_eligible,true
+TC-03,ORD-1003,PRD-HAP-001,2026-02-10,accidental_damage,not_eligible,true
+TC-04,ORD-1004,PRD-ELC-001,2025-12-02,power_failure,needs_evidence,false
+TC-05,ORD-1005,PRD-LAP-002,2026-03-05,hardware_failure,eligible,true

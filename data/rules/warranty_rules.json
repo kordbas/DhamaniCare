@@ -1,0 +1,58 @@
+{
+  "policy_version": "2026.08-demo",
+  "classification": "synthetic_operational_policy",
+  "disclaimer": "هذه قواعد تشغيلية تعليمية للعرض وليست شروطاً قانونية نهائية. تعتمد النسخة التجارية بعد مراجعة قانونية ومالية.",
+  "return_window_days": 14,
+  "warranty_defaults": {
+    "new_device_days": 730,
+    "repair_recurrence_days": 30,
+    "inspection_sla_business_hours": 48,
+    "free_cancellation_hours": 4,
+    "late_arrival_free_minutes": 30,
+    "tax_rate": 0.15
+  },
+  "categories": {
+    "laptop": {"warranty_days": 730, "route": "مركز خدمة إلكترونيات", "covered": ["hardware_failure", "power_failure", "performance_degradation"]},
+    "mobile": {"warranty_days": 365, "route": "مركز خدمة إلكترونيات", "covered": ["hardware_failure", "power_failure", "performance_degradation"]},
+    "home_appliance": {"warranty_days": 730, "route": "ورشة أجهزة منزلية", "covered": ["hardware_failure", "power_failure", "performance_degradation", "leakage", "error_code"]},
+    "small_electronics": {"warranty_days": 365, "route": "مركز خدمة إلكترونيات", "covered": ["hardware_failure", "power_failure", "performance_degradation"]},
+    "refrigeration": {"warranty_days": 730, "route": "فني تبريد معتمد", "covered": ["hardware_failure", "performance_degradation", "leakage", "error_code"]},
+    "laundry": {"warranty_days": 730, "route": "فني أجهزة منزلية", "covered": ["hardware_failure", "power_failure", "performance_degradation", "leakage", "error_code"]},
+    "air_conditioning": {"warranty_days": 730, "route": "فني تكييف معتمد", "covered": ["hardware_failure", "performance_degradation", "leakage", "error_code"]},
+    "cooking_appliances": {"warranty_days": 730, "route": "فني أجهزة طبخ معتمد", "covered": ["hardware_failure", "power_failure", "performance_degradation", "error_code"]},
+    "large_electronics": {"warranty_days": 730, "route": "مركز خدمة شاشات", "covered": ["hardware_failure", "power_failure", "performance_degradation"]},
+    "small_appliances": {"warranty_days": 730, "route": "فني أجهزة صغيرة", "covered": ["hardware_failure", "power_failure", "performance_degradation", "leakage"]},
+    "water_cooler": {"warranty_days": 730, "route": "فني تبريد معتمد", "covered": ["hardware_failure", "performance_degradation", "leakage"]},
+    "cleaning_appliances": {"warranty_days": 730, "route": "فني أجهزة صغيرة", "covered": ["hardware_failure", "power_failure", "performance_degradation"]},
+    "ventilation": {"warranty_days": 730, "route": "فني تهوية", "covered": ["hardware_failure", "performance_degradation"]},
+    "coffee_appliances": {"warranty_days": 730, "route": "فني أجهزة صغيرة", "covered": ["hardware_failure", "performance_degradation", "leakage"]}
+    ,"microwave": {"warranty_days": 730, "route": "فني أجهزة طبخ معتمد", "covered": ["hardware_failure", "power_failure", "performance_degradation", "error_code"]}
+    ,"dishwasher": {"warranty_days": 730, "route": "فني أجهزة منزلية", "covered": ["hardware_failure", "performance_degradation", "leakage", "error_code"]}
+    ,"fan": {"warranty_days": 730, "route": "فني أجهزة صغيرة", "covered": ["hardware_failure", "power_failure", "performance_degradation"]}
+    ,"toaster": {"warranty_days": 730, "route": "فني أجهزة صغيرة", "covered": ["hardware_failure", "power_failure", "performance_degradation"]}
+    ,"evaporative_cooler": {"warranty_days": 730, "route": "فني تبريد معتمد", "covered": ["hardware_failure", "performance_degradation", "leakage"]}
+    ,"food_processor": {"warranty_days": 730, "route": "فني أجهزة صغيرة", "covered": ["hardware_failure", "power_failure", "performance_degradation", "leakage"]}
+  },
+  "excluded_issues": ["accidental_damage", "liquid_damage", "unauthorized_repair", "cosmetic_damage", "consumable_wear", "normal_behavior"],
+  "mandatory_escalations": ["safety_incident", "gas_leak", "burning_smell", "smoke", "electric_shock"],
+  "evidence_policy": {
+    "required_for_claim": ["order_ref", "product_ref", "purchase_evidence", "issue_description"],
+    "optional_supporting": ["serial_number", "fault_code", "photos", "short_video", "previous_repair_invoice"],
+    "high_risk_rule": "لا يطلب من العميل فتح الجهاز أو إجراء اختبار كهربائي أو غازي؛ يتم تحويل الحالة لفني معتمد."
+  },
+  "pricing_policy": {
+    "visibility": "customer_price_only",
+    "inspection_fee_is_deductible": true,
+    "quote_before_repair": true,
+    "extra_fault_requires_new_approval": true,
+    "synthetic_examples": [
+      {"service_code": "DIAG-HOME", "technician_rate": 45, "customer_price": 79, "currency": "SAR"},
+      {"service_code": "DIAG-AC", "technician_rate": 55, "customer_price": 99, "currency": "SAR"},
+      {"service_code": "VISIT-EXTRA", "technician_rate": 25, "customer_price": 49, "currency": "SAR"}
+    ]
+  },
+  "routing_policy": {
+    "allowed_routes": ["دعم عن بعد", "مركز خدمة إلكترونيات", "مركز خدمة شاشات", "فني تبريد معتمد", "فني تكييف معتمد", "فني أجهزة منزلية", "فني أجهزة طبخ معتمد", "فني أجهزة صغيرة", "فني تهوية", "مراجعة بشرية", "طوارئ سلامة وفني معتمد"],
+    "external_actions": "simulation_only"
+  }
+}

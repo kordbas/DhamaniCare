@@ -1,0 +1,10 @@
+streamlit>=1.36,<2
+starlette>=0.46,<1
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+anthropic>=0.34,<1
+qdrant-client>=1.10,<2
+sentence-transformers>=3.0,<4
+PyYAML>=6.0,<7
+pandas>=2.0,<3
+pytest>=8.0,<9

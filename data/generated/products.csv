@@ -1,0 +1,46 @@
+product_ref,product_name,category,warranty_days,device_family,brand
+PRD-LAP-001,Northstar Air 14,laptop,730,laptop,Northstar
+PRD-LAP-002,Northstar Pro 16,laptop,730,laptop,Northstar
+PRD-LAP-003,Vertex Book 15,laptop,730,laptop,Vertex
+PRD-MOB-001,Orbit One,mobile,365,mobile,Orbit
+PRD-MOB-002,Orbit Max,mobile,365,mobile,Orbit
+PRD-MOB-003,Nova Tab 11,mobile,365,mobile,Nova
+PRD-ELC-001,SignalSound Buds,small_electronics,365,small_electronics,SignalSound
+PRD-ELC-002,GlowDock Mini,small_electronics,365,small_electronics,GlowDock
+PRD-ELC-003,LinkSphere Router,small_electronics,365,small_electronics,LinkSphere
+PRD-HAP-001,HomeCare جهاز منزلي متعدد,home_appliance,730,small_appliances,HomeCare
+PRD-REF-001,PolarHome ثلاجة 500,refrigeration,730,refrigeration,PolarHome
+PRD-REF-002,PolarHome فريزر أفقي,refrigeration,730,refrigeration,PolarHome
+PRD-REF-003,FrostLine ثلاجة بابين,refrigeration,730,refrigeration,FrostLine
+PRD-LAU-001,WashFlow غسالة أمامية,laundry,730,laundry,WashFlow
+PRD-LAU-002,WashFlow مجفف ملابس,laundry,730,laundry,WashFlow
+PRD-LAU-003,SpinMate غسالة علوية,laundry,730,laundry,SpinMate
+PRD-AC-001,CoolNest مكيف سبليت,air_conditioning,730,air_conditioning,CoolNest
+PRD-AC-002,CoolNest مكيف شباك,air_conditioning,730,air_conditioning,CoolNest
+PRD-AC-003,BreezePro مكيف متنقل,air_conditioning,730,air_conditioning,BreezePro
+PRD-COO-001,HeatCraft فرن كهربائي,cooking_appliances,730,cooking_appliances,HeatCraft
+PRD-COO-002,HeatCraft بوتاجاز كهربائي,cooking_appliances,730,cooking_appliances,HeatCraft
+PRD-COO-003,FlameLine سطح طبخ,cooking_appliances,730,cooking_appliances,FlameLine
+PRD-DIS-001,ViewPoint شاشة منزلية,large_electronics,730,large_electronics,ViewPoint
+PRD-DIS-002,ViewPoint شاشة ذكية 65,large_electronics,730,large_electronics,ViewPoint
+PRD-DIS-003,CinemaGlow بروجكتر منزلي,large_electronics,730,large_electronics,CinemaGlow
+PRD-SML-001,BlendMate خلاط,small_appliances,730,small_appliances,BlendMate
+PRD-SML-002,SteamLine مكواة,small_appliances,730,small_appliances,SteamLine
+PRD-SML-003,RiceCraft قدر طبخ,small_appliances,730,small_appliances,RiceCraft
+PRD-SML-004,AirCrisp قلاية هوائية,small_appliances,730,small_appliances,AirCrisp
+PRD-WAT-001,FreshDrop برادة مياه,water_cooler,730,water_cooler,FreshDrop
+PRD-WAT-002,AquaPure موزع ماء,water_cooler,730,water_cooler,AquaPure
+PRD-CLE-001,CleanPath مكنسة,cleaning_appliances,730,cleaning_appliances,CleanPath
+PRD-CLE-002,CleanPath مكنسة روبوت,cleaning_appliances,730,cleaning_appliances,CleanPath
+PRD-VENT-001,AirFlow شفاط مطبخ,ventilation,730,ventilation,AirFlow
+PRD-VENT-002,AirFlow شفاط جداري,ventilation,730,ventilation,AirFlow
+PRD-COF-001,BrewLab ماكينة قهوة,coffee_appliances,730,coffee_appliances,BrewLab
+PRD-COF-002,CalmBrew آلة إسبرسو,coffee_appliances,730,coffee_appliances,CalmBrew
+PRD-MIC-001,HeatWave ميكروويف,microwave,730,microwave,HeatWave
+PRD-DWS-001,ClearWash غسالة صحون,dishwasher,730,dishwasher,ClearWash
+PRD-FAN-001,BreezeCore مروحة,fan,730,fan,BreezeCore
+PRD-FAN-002,BreezeCore مروحة عمودية,fan,730,fan,BreezeCore
+PRD-TOA-001,ToastLine محمصة,toaster,730,toaster,ToastLine
+PRD-EVC-001,CoolMist مبرد صحراوي,evaporative_cooler,730,evaporative_cooler,CoolMist
+PRD-JUI-001,FreshPress عصارة,food_processor,730,food_processor,FreshPress
+PRD-JUI-002,FreshPress محضرة طعام,food_processor,730,food_processor,FreshPress

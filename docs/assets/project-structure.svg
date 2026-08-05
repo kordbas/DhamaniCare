@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title description">
+  <title id="title">DhamaniCare project structure</title>
+  <desc id="description">A folder structure diagram showing the Streamlit application, data, documentation, scripts, source modules, and tests.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7fbfb"/>
+      <stop offset="100%" stop-color="#eef5f5"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#10233f" flood-opacity=".10"/>
+    </filter>
+    <style>
+      .title { font: 700 38px Arial, sans-serif; fill: #10233f; }
+      .subtitle { font: 400 19px Arial, sans-serif; fill: #52677f; }
+      .folder { font: 700 21px Arial, sans-serif; fill: #10233f; }
+      .file { font: 400 17px Arial, sans-serif; fill: #334a63; }
+      .note { font: 400 15px Arial, sans-serif; fill: #547086; }
+      .chip { font: 700 14px Arial, sans-serif; fill: #086f70; letter-spacing: .4px; }
+      .connector { stroke: #8db8ba; stroke-width: 3; stroke-linecap: round; }
+      .card { stroke: #d4e2e3; stroke-width: 2; filter: url(#shadow); }
+    </style>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#background)"/>
+  <rect x="72" y="58" width="1456" height="884" rx="30" fill="#ffffff" class="card"/>
+
+  <text x="132" y="145" class="title">DhamaniCare · Project Structure</text>
+  <text x="132" y="181" class="subtitle">Arabic-first warranty assistant — traceable knowledge, safe tool orchestration, and testable product logic</text>
+
+  <rect x="132" y="225" width="1336" height="86" rx="18" fill="#10233f"/>
+  <path d="M170 253h24l9 10h45v28h-78z" fill="#5ce0d3"/>
+  <text x="274" y="275" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">DhamaniCare_Project/</text>
+  <text x="1236" y="275" class="chip" fill="#5ce0d3">PYTHON · STREAMLIT · RAG</text>
+
+  <line x1="300" y1="311" x2="300" y2="853" class="connector"/>
+
+  <g>
+    <line x1="300" y1="367" x2="350" y2="367" class="connector"/>
+    <rect x="350" y="330" width="330" height="135" rx="18" fill="#e9faf8" class="card"/>
+    <text x="382" y="375" class="folder">Application</text>
+    <text x="382" y="408" class="file">app.py · Arabic RTL Streamlit UI</text>
+    <text x="382" y="436" class="file">requirements.txt · dependencies</text>
+  </g>
+
+  <g>
+    <line x1="300" y1="537" x2="350" y2="537" class="connector"/>
+    <rect x="350" y="490" width="330" height="180" rx="18" fill="#f1f7ff" class="card"/>
+    <text x="382" y="535" class="folder">data/</text>
+    <text x="382" y="568" class="file">knowledge_base/ · policies</text>
+    <text x="382" y="596" class="file">rules/ · warranty rules</text>
+    <text x="382" y="624" class="file">generated/ · synthetic catalogues</text>
+  </g>
+
+  <g>
+    <line x1="300" y1="737" x2="350" y2="737" class="connector"/>
+    <rect x="350" y="700" width="330" height="142" rx="18" fill="#fff8e8" class="card"/>
+    <text x="382" y="745" class="folder">docs/</text>
+    <text x="382" y="778" class="file">Project specification</text>
+    <text x="382" y="806" class="file">RAG governance + visual assets</text>
+  </g>
+
+  <line x1="680" y1="402" x2="760" y2="402" class="connector"/>
+  <rect x="760" y="330" width="380" height="512" rx="22" fill="#f7fbfb" stroke="#b9dada" stroke-width="3" filter="url(#shadow)"/>
+  <text x="798" y="381" class="folder">src/ · Product logic</text>
+  <line x1="798" y1="404" x2="1100" y2="404" stroke="#d6e6e6" stroke-width="2"/>
+  <rect x="798" y="432" width="304" height="64" rx="12" fill="#e9faf8"/>
+  <text x="820" y="462" class="file"><tspan font-weight="700">rag/</tspan><tspan> · documents, embeddings, retrieval</tspan></text>
+  <text x="820" y="485" class="note">Hybrid search · reranking · grounded sources</text>
+  <rect x="798" y="516" width="304" height="64" rx="12" fill="#f1f7ff"/>
+  <text x="820" y="546" class="file"><tspan font-weight="700">agent/</tspan><tspan> · orchestrator, tool registry</tspan></text>
+  <text x="820" y="569" class="note">Step limits · evidence gates · safe routing</text>
+  <rect x="798" y="600" width="304" height="64" rx="12" fill="#fff8e8"/>
+  <text x="820" y="630" class="file"><tspan font-weight="700">tools/</tspan><tspan> · risk, invoice, warranty</tspan></text>
+  <text x="820" y="653" class="note">Validated deterministic decisions</text>
+  <rect x="798" y="684" width="304" height="112" rx="12" fill="#f4efff"/>
+  <text x="820" y="714" class="file"><tspan font-weight="700">llm/</tspan><tspan> · optional Claude client</tspan></text>
+  <text x="820" y="742" class="file"><tspan font-weight="700">services/</tspan><tspan> · product pipeline</tspan></text>
+  <text x="820" y="770" class="file">schemas.py · config.py · audit.py</text>
+
+  <g>
+    <line x1="1140" y1="487" x2="1210" y2="487" class="connector"/>
+    <rect x="1210" y="430" width="258" height="116" rx="18" fill="#f4efff" class="card"/>
+    <text x="1240" y="475" class="folder">scripts/</text>
+    <text x="1240" y="507" class="file">Ingest + generate</text>
+  </g>
+  <g>
+    <line x1="1140" y1="676" x2="1210" y2="676" class="connector"/>
+    <rect x="1210" y="618" width="258" height="116" rx="18" fill="#fff0f1" class="card"/>
+    <text x="1240" y="663" class="folder">tests/</text>
+    <text x="1240" y="695" class="file">RAG · tools · pipeline</text>
+  </g>
+
+  <text x="132" y="905" class="note">Only synthetic educational data is versioned. Local secrets, runtime logs, and virtual environments are ignored.</text>
+</svg>
